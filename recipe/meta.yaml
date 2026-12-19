@@ -1,12 +1,12 @@
-{% set version = "4.6.1" %}
+{% set version = "4.7.0" %}
 
 package:
   name: python-can
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/p/python_can/python_can-{{ version }}.tar.gz
-  sha256: 290fea135d04b8504ebff33889cc6d301e2181a54099116609f940825ffe5005
+  url: https://files.pythonhosted.org/packages/source/p/python_can/python_can-{{ version }}.tar.gz
+  sha256: 081931457a878fc5620e3214752288360dd2b300a0d51e44e7fc2bec7530e8f4
 
 build:
   noarch: python
